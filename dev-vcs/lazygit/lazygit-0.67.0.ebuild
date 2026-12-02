@@ -27,7 +27,7 @@ RESTRICT="mirror"
 
 RDEPEND="dev-vcs/git"
 BDEPEND="
-		>=dev-lang/go-1.25.0
+		>=dev-lang/go-1.27.0
 "
 
 DOCS=( {CODE-OF-CONDUCT,CONTRIBUTING,README}.md docs )
